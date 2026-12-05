@@ -1,0 +1,17 @@
+vol_status,tone_status,gdelt_vol_2021_2022,gdelt_vol_2023_2026,gdelt_vol_total,gdelt_momentum_ratio,gdelt_tone_2021_2026,gdelt_tone_2023_2026,status,firm
+ok,pending,6951.0,7741.0,14692.0,1.1136363636363635,,,ok/pending,
+ok,pending,13198.0,20601.0,33799.0,1.560875823926055,,,,GOOGLE
+ok,pending,7017.0,13706.0,20723.0,1.9531205471644344,,,ok/pending,
+rate_limited,pending,0.0,0.0,0.0,1.0,,,,INTEL
+rate_limited,pending,0.0,0.0,0.0,1.0,,,,NEC
+pending,pending,0.0,0.0,0.0,1.0,,,,FUJITSU
+pending,pending,0.0,0.0,0.0,1.0,,,,ORIGIN QUANTUM COMPUTING TECH HEFEI
+pending,pending,0.0,0.0,0.0,1.0,,,,RIGETTI
+pending,pending,0.0,0.0,0.0,1.0,,,,D WAVE SYSTEMS
+pending,pending,0.0,0.0,0.0,1.0,,,,IONQ
+pending,pending,0.0,0.0,0.0,1.0,,,,1QB INFORMATION TECH
+pending,pending,0.0,0.0,0.0,1.0,,,,QUANTINUUM
+pending,pending,0.0,0.0,0.0,1.0,,,,IQM FINLAND
+pending,pending,0.0,0.0,0.0,1.0,,,,PSIQUANTUM
+pending,pending,0.0,0.0,0.0,1.0,,,,ATOM COMPUTING
+pending,pending,0.0,0.0,0.0,1.0,,,,QUANTUM MACHINES
