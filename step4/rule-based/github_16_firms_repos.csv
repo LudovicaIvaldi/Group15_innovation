@@ -1,0 +1,473 @@
+firm,org,repo_name,stars,forks,open_issues,language,created_at,pushed_at,description
+IBM,Qiskit,Qiskit/qiskit,8029,3159,1118,Python,2017-03-03,2026-12-07,"Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives."
+IBM,Qiskit,Qiskit/qiskit-aer,722,458,249,C++,2018-12-17,2026-11-24,Aer is a high performance simulator for quantum circuits that includes noise models
+IBM,Qiskit,Qiskit/rustworkx,1796,230,135,Rust,2019-05-10,2026-12-04,A high performance Python graph library implemented in Rust.
+IBM,Qiskit,Qiskit/qiskit-bot,23,27,7,Python,2019-09-03,2024-07-30,Github bot to automate various aspects of Qiskit development
+IBM,Qiskit,Qiskit/RFCs,38,40,11,,2020-01-22,2025-09-19,RFCs for changes to Qiskit ecosystem
+IBM,Qiskit,Qiskit/ibm-quantum-schemas,21,36,4,Python,2020-10-19,2026-10-21,IBM Quantum API Schemas
+IBM,Qiskit,Qiskit/qiskit_sphinx_theme,24,33,5,SCSS,2020-11-05,2026-10-11,A Sphinx theme and documentation guidelines for Qiskit and Qiskit Ecosystem projects
+IBM,Qiskit,Qiskit/ecosystem,170,103,7,Python,2021-08-04,2026-12-07,The Qiskit ecosystem is a collection of tools created by researchers and developers who use Qiskit every day.
+IBM,Qiskit,Qiskit/.github,74,15,1,,2021-08-11,2026-06-29,A place for Qiskit Projects
+IBM,Qiskit,Qiskit/qiskit-mthree,56,38,7,Python,2021-08-16,2026-09-29,Matrix-free Measurement Mitigation
+IBM,Qiskit,Qiskit/qiskit-ibm-runtime,246,238,102,Python,2021-11-05,2026-12-07,Client for IBM Quantum Compute (formerly known as Qiskit Runtime)
+IBM,Qiskit,Qiskit/qiskit-neko,14,22,5,Python,2022-01-07,2025-12-15,An integration test suite for Qiskit
+IBM,Qiskit,Qiskit/qiskit-serverless,118,58,29,Python,2022-09-15,2026-12-07,A programming model for leveraging quantum and classical resources
+IBM,Qiskit,Qiskit/qiskit-cutting,105,44,62,Python,2022-09-29,2026-12-03,Reduce width and depth of quantum circuits by cutting gates and wires.
+IBM,Qiskit,Qiskit/qiskit-qasm3-import,27,10,11,Python,2022-11-09,2026-12-04,Importer from OpenQASM 3 to Qiskit's QuantumCircuit
+IBM,Qiskit,Qiskit/ffsim,118,51,41,Python,2023-08-21,2026-12-05,Faster simulation of fermionic quantum circuits.
+IBM,Qiskit,Qiskit/documentation,112,248,213,Jupyter Notebook,2023-09-06,2026-12-07,The documentation content home for https://quantum.cloud.ibm.com/docs
+IBM,Qiskit,Qiskit/openqasm3_parser,29,17,44,Rust,2024-01-05,2026-09-24,Parser and semantic analyzer for the OpenQASM3 language 
+IBM,Qiskit,Qiskit/qiskit-ibm-transpiler,41,19,9,Jupyter Notebook,2024-03-06,2026-12-01,A library to use the Qiskit Transpiler Service and the AI-powered transpiler passes.
+IBM,Qiskit,Qiskit/benchpress,168,44,14,OpenQASM,2024-06-18,2026-11-05,A tool for benchmarking quantum software
+IBM,Qiskit,Qiskit/qiskit-ibm-catalog,18,7,13,Python,2024-08-16,2026-12-07,Client for the IBM Quantum Functions service
+IBM,Qiskit,Qiskit/qiskit-sqd,105,49,39,Python,2024-08-16,2026-12-07,Sample-based Quantum Diagonalization: Classically postprocess noisy quantum samples to yield more accurate eigenvalue estimations.
+IBM,Qiskit,Qiskit/qiskit-dice-solver,28,13,21,Python,2024-08-16,2026-08-20,An eigensolver used to scale up SQD chemistry workflows past 30 orbitals
+IBM,Qiskit,Qiskit/qiskit-obp,44,18,22,Python,2024-08-16,2026-12-04,Reducing depth of circuits with operator backpropagation
+IBM,Qiskit,Qiskit/qiskit-mpf,36,11,11,Python,2024-08-16,2026-12-04,Reducing the Trotter error of Hamiltonian dynamics with multi-product formulas
+IBM,Qiskit,Qiskit/qiskit-addon-utils,31,13,33,Python,2024-08-19,2026-12-04,Utilities to support workflows leveraging Qiskit addons
+IBM,Qiskit,Qiskit/qiskit-aqc-tensor,34,18,34,Python,2024-10-31,2026-12-01,Reduce circuit depth by compressing initial layers via approximate quantum compilation with tensor networks (AQC-Tensor)
+IBM,Qiskit,Qiskit/qiskit-cpp,43,26,11,C++,2025-02-06,2026-11-27,"Qiskit C++ is an opensource interface to quantum centric supercomputing, compatible interface to Qiskit in C++"
+IBM,Qiskit,Qiskit/samplomatic,27,15,39,Python,2025-08-05,2026-11-16,"Sample randomizations of Qiskit quantum circuits (e.g. Pauli twirling and noise injection) using declarative, composable annotations."
+IBM,Qiskit,Qiskit/mcp-servers,48,20,1,Python,2025-09-05,2026-10-08,"A collection of MCP servers to allow LLMs to use the qiskit,qiskit-ibm-runtime library,  qiskit-ibm-transpiler, qiskit-code-assistant servic"
+IBM,Qiskit,Qiskit/qiskit-ibm-runtime-c,12,15,18,Rust,2025-09-16,2026-10-27,IBM Quantum Platform API Client for Qiskit's C API
+IBM,Qiskit,Qiskit/qiskit-sqd-hpc,20,6,6,C++,2025-09-17,2026-12-02,qiskit-addon-sqd-hpc is a modern C++17/20/23/26 software library to enable large-scale sample-based quantum diagonalization (SQD) calculatio
+IBM,Qiskit,Qiskit/qiskit-pna,9,6,24,Python,2025-09-17,2026-12-07,Mitigate gate noise in expectation values by propagating the observable through the inverse noise channel.
+IBM,Qiskit,Qiskit/pauli-prop,13,13,19,Python,2025-09-18,2026-12-01,Library for performing Pauli propagation
+IBM,Qiskit,Qiskit/qiskit-slc,8,7,10,Python,2025-10-06,2026-12-02,Reducing PEC sampling overhead with shaded lightcones
+IBM,Qiskit,Qiskit/qiskit-opt-mapper,25,15,27,Python,2025-10-17,2026-12-07,Mapping combinatorial optimization problems to quantum computers
+IBM,Qiskit,Qiskit/Qiskit.jl,23,6,15,Julia,2025-11-03,2026-11-18,Julia binding for Qiskit
+IBM,Qiskit,Qiskit/qiskit-rs,15,10,21,Rust,2025-11-13,2026-11-06,Rust binding for Qiskit
+IBM,Qiskit,Qiskit/qiskit-fermions,31,14,18,Rust,2026-01-21,2026-12-04,A toolkit for working with fermionic systems
+IBM,Qiskit,Qiskit/QiskitIBMRuntime.jl,4,3,2,Julia,2026-02-12,2026-10-27,"Execute circuits on an IBM quantum computer from Julia, using the Qiskit IBM Runtime service"
+IBM,Qiskit,Qiskit/qiskit-fulqrum,20,9,32,C++,2026-03-04,2026-12-07,A generalized framework for quantum subspace sparse linear algebra
+IBM,Qiskit,Qiskit/qiskit-noise-learning,11,4,25,Python,2026-04-13,2026-11-30,A toolkit for randomization-based quantum noise characterization.
+IBM,Qiskit,Qiskit/qiskit-paulice,18,7,5,Rust,2026-05-12,2026-12-04,Embedding spacetime Pauli checks into Clifford circuits
+IBM,Qiskit,Qiskit/qiskit-fortran,5,4,14,Jupyter Notebook,2026-05-19,2026-10-01,Fortran binding for Qiskit
+IBM,Qiskit,Qiskit/sbd-eigensolver-python,4,3,8,Python,2026-08-19,2026-11-16,Python wrapper to SBD eigensolver
+IBM,Qiskit,Qiskit/coheriq,2,1,15,Python,2026-08-26,2026-11-08,"Swap in an accelerated implementation of a library without changing the code that calls it. Built for GPU, MPI, and HPC engines that ship se"
+IBM,Qiskit,Qiskit/qiskit-mitigation,10,8,12,Python,2026-08-26,2026-12-07,A toolbox for handling noise in quantum computations
+IBM,Qiskit,Qiskit/qiskit-resource-estimation,3,0,0,Python,2026-09-16,2026-11-10,"Resource estimation for fault-tolerant quantum computers, with a specific focus on magic, routing and entanglement"
+IBM,Qiskit,Qiskit/skills,41,11,1,Python,2026-09-23,2026-11-11,Agent Skills for building IBM Quantum and Qiskit quantum computing workflows
+IBM,Qiskit,Qiskit/qiskit-bosons,6,0,0,Python,2026-10-28,2026-12-03,A toolkit for working with bosonic systems
+IBM,Qiskit,Qiskit/qiskit-swapnet,3,1,1,Python,2026-11-05,2026-11-17,"One QAOA cost layer, laid out and routed onto a real device within a budget of k parallel SWAP layers"
+IBM,Qiskit,Qiskit/qiskit.github.io,0,1,0,HTML,2026-11-06,2026-11-06,
+IBM,qiskit-community,qiskit-community/qiskit-presentations,87,60,1,Jupyter Notebook,2018-09-06,2026-09-14,Awesome Qiskit presentations
+IBM,qiskit-community,qiskit-community/qiskit-community-tutorials,871,522,56,Jupyter Notebook,2019-07-10,2026-10-06,A collection of Jupyter notebooks developed by the community showing how to use Qiskit
+IBM,qiskit-community,qiskit-community/qiskit-aqt-provider,36,26,3,Python,2019-09-25,2026-12-02,Qiskit provider for AQT backends.
+IBM,qiskit-community,qiskit-community/QuantumGraph,27,16,0,Jupyter Notebook,2020-02-21,2026-04-16,
+IBM,qiskit-community,qiskit-community/qiskit-ionq,64,32,17,Python,2020-10-08,2026-12-02,Qiskit provider for IonQ backends
+IBM,qiskit-community,qiskit-community/Quantum-Challenge-Grader,56,67,5,Python,2020-10-22,2026-11-13,Grading client for the IBM Quantum Challenges
+IBM,qiskit-community,qiskit-community/qiskit-metal,442,274,13,Python,2020-11-12,2026-11-25,"Python framework for designing & analyzing superconducting quantum chips. Lite-by-default, headless-friendly, EDA-grade."
+IBM,qiskit-community,qiskit-community/qiskit-nature,402,231,61,Python,2021-01-27,2026-08-13,"Qiskit Nature is an open-source, quantum computing, framework for solving quantum mechanical natural science problems."
+IBM,qiskit-community,qiskit-community/qiskit-experiments,198,141,142,Python,2021-02-24,2026-09-10,Qiskit Experiments
+IBM,qiskit-community,qiskit-community/.github,1,1,0,,2021-09-17,2026-09-10,
+IBM,qiskit-community,qiskit-community/monodromy,18,13,11,Python,2021-11-04,2026-11-19,Computations in the monodromy polytope for quantum gate sets
+IBM,qiskit-community,qiskit-community/mapomatic,64,17,11,Python,2022-02-03,2026-09-12,Automatic mapping of compiled circuits to low-noise sub-graphs
+IBM,qiskit-community,qiskit-community/subgraph-isomorphism,22,10,0,Python,2022-03-28,2026-03-16,A quantum algorithm for the subgraph isomorphism problem
+IBM,qiskit-community,qiskit-community/qiskit-nature-pyscf,23,10,3,Python,2022-10-20,2025-08-12,Documentation at https://qiskit-community.github.io/qiskit-nature-pyscf/
+IBM,qiskit-community,qiskit-community/korean-community,35,21,3,Jupyter Notebook,2023-03-13,2026-05-13,
+IBM,qiskit-community,qiskit-community/rustiq,15,6,2,Python,2023-05-04,2025-04-24,
+IBM,qiskit-community,qiskit-community/qiskit-algorithms,201,88,42,Python,2023-07-17,2026-10-16,A library of quantum algorithms for Qiskit.
+IBM,qiskit-community,qiskit-community/qiskit-qubit-reuse,28,16,3,Python,2023-07-18,2026-09-23,A Qiskit transpiler stage plugin to enable qubit reuse via mid-circuit measurement and reset.
+IBM,qiskit-community,qiskit-community/qopt-best-practices,50,21,13,Jupyter Notebook,2023-09-18,2026-06-30,"A collection of guidelines to run quantum optimization algorithms on superconducting qubits with Qiskit, using as reference the Quantum Appr"
+IBM,qiskit-community,qiskit-community/quantum-enablement,34,8,19,Python,2024-01-09,2025-09-02,IBM Quantum Engineering and Enabling Technologies
+IBM,qiskit-community,qiskit-community/flake8-qiskit-migration,2,3,0,Python,2024-02-09,2026-02-24,A flake8 plugin to detect deprecated Qiskit imports for the 1.0 release
+IBM,qiskit-community,qiskit-community/qiskit-sat-synthesis,12,4,0,Jupyter Notebook,2024-03-14,2026-11-06,Collection of SAT-based synthesis methods for Qiskit
+IBM,qiskit-community,qiskit-community/qiskit-device-benchmarking,30,26,14,Jupyter Notebook,2024-03-20,2026-10-27,Device level benchmarks through Qiskit
+IBM,qiskit-community,qiskit-community/povm-toolbox,42,3,19,Python,2024-04-25,2026-07-20,A toolbox for the implementation of positive operator-valued measures (POVMs).
+IBM,qiskit-community,qiskit-community/QBioCode,48,20,3,Jupyter Notebook,2024-06-07,2026-09-18,QBioCode is a suite of computational resources to support quantum applications in healthcare and life science data.
+IBM,qiskit-community,qiskit-community/rustiq-core,1,4,5,Rust,2024-07-05,2026-12-03,Quantum circuit synthesis algorithm in rust
+IBM,qiskit-community,qiskit-community/qiskit-quimb,17,7,4,Python,2024-07-30,2026-07-10,Simulate Qiskit circuits using quimb.
+IBM,qiskit-community,qiskit-community/mps-to-circuit,17,3,4,Python,2024-08-09,2025-04-01,Convert a matrix product state of arbitrary bond dimension to a Qiskit circuit.
+IBM,qiskit-community,qiskit-community/gem-suite,7,1,0,Rust,2024-09-06,2026-09-11,Qiskit Experiments library for GEM experiments
+IBM,qiskit-community,qiskit-community/qiskit-human-eval,34,11,13,Python,2024-11-08,2026-10-16,qiskit-humaneval is a dataset for evaluating LLM's at writing Qiskit code.
+IBM,qiskit-community,qiskit-community/qiskit-pasqal-provider,11,2,3,Python,2024-11-26,2026-11-30,Necessary abstractions to program Pasqal's analog neutral atom QPUs from Qiskit.
+IBM,qiskit-community,qiskit-community/gadd,4,0,6,Python,2024-11-27,2025-10-27,Genetic Algorithm-based Dynamical Decoupling with Qiskit
+IBM,qiskit-community,qiskit-community/spank-plugins,58,21,16,C,2025-01-24,2026-12-03,Slurm Spank plugins for Quantum resources and jobs support
+IBM,qiskit-community,qiskit-community/qiskit-basis-constructor,3,1,1,Python,2025-03-27,2025-03-27,Beta version of a new translation plugin for the Qiskit compiler
+IBM,qiskit-community,qiskit-community/qaoa_training_pipeline,21,19,18,Jupyter Notebook,2025-04-16,2026-11-12, A pipeline and methods to generate good parameters for QAOA Ansatz circuits. 
+IBM,qiskit-community,qiskit-community/qiskit-tnqs,13,2,6,Python,2025-04-16,2026-01-22,Simulate Qiskit circuits using TensorNetworkQuantumSimulator.jl without leaving Python
+IBM,qiskit-community,qiskit-community/qiskit-function-templates,31,18,0,Python,2025-04-16,2026-11-10,Realistic examples of how to build utility-scale managed workflows with Qiskit and Qiskit addons
+IBM,qiskit-community,qiskit-community/prefect-qiskit,9,2,4,Python,2025-04-30,2026-08-12,Prefect workflow integration for Qiskit Primitives.
+IBM,qiskit-community,qiskit-community/adapt-aqc,4,2,3,Python,2025-06-18,2026-01-14,
+IBM,qiskit-community,qiskit-community/bicycle-architecture-compiler,44,13,7,Rust,2025-07-30,2026-11-10,A compiler prototype targeting a bicycle architecture from PBC circuits
+IBM,qiskit-community,qiskit-community/qrmi,71,47,36,Rust,2025-08-05,2026-12-04,"Thin and vendor agnostic layer to access, control and monitor underlying on-prem or cloud quantum computers"
+IBM,qiskit-community,qiskit-community/qiskit-c-api-demo,39,15,4,C++,2025-09-18,2026-07-27,"qiskit-c-api-demo is a C++17/MPI implementation for HPC environments, enabling scalable hybrid quantum–classical workflows. "
+IBM,qiskit-community,qiskit-community/rsgridsynth,16,13,7,Rust,2025-10-21,2026-12-04,"high-precision Rust-based synthesizer that decomposes single-qubit Z-axis rotations into Clifford+T gate sequences, using number-theoretic a"
+IBM,qiskit-community,qiskit-community/mdx-link-extract,0,0,1,Rust,2025-12-05,2026-01-30,Fast link extraction in MDX files
+IBM,qiskit-community,qiskit-community/qcsc-prefect,7,11,23,Python,2026-04-10,2026-12-03,A modular workspace for portable HPC workflow orchestration with Prefect.
+IBM,qiskit-community,qiskit-community/quantum-fragment-methods,16,5,8,Python,2026-04-15,2026-11-18, A Python package for quantum chemistry tailored toward fragment-based embedding and quantum algorithms applied to macromolecule simulations
+IBM,qiskit-community,qiskit-community/opt-best-practices-workshop,0,3,0,Jupyter Notebook,2026-04-22,2026-08-21,
+IBM,qiskit-community,qiskit-community/Qiskit-QuantumKatas,10,2,3,Python,2026-05-01,2026-11-27,A benchmark dataset for evaluating Large Language Models on quantum computing code generation tasks using Qiskit. Derived from https://githu
+IBM,qiskit-community,qiskit-community/qcode-discovery,27,5,12,Python,2026-05-12,2026-10-23,Discovering bivariate bicycle (BB) and perturbed bivariate bicycle (PBB) quantum LDPC codes via LLM-guided evolutionary search.
+IBM,qiskit-community,qiskit-community/qiskit-warmup-workshop,7,1,0,Jupyter Notebook,2026-06-26,2026-07-10,A 5 day workshop on Qiskit for the Amravati QIC
+IBM,qiskit-community,qiskit-community/qce26-tut-deploying-fermionic,0,0,0,Ruby,2026-07-27,2026-09-16,
+IBM,qiskit-community,qiskit-community/vib-sqd,0,0,0,Python,2026-09-09,2026-12-04,A Qiskit-native workflow for vibrational-state simulation with sample-based quantum diagonalization (SQD).
+IBM,qiskit-community,qiskit-community/nedo-seminars-season2,3,0,0,Jupyter Notebook,2026-10-05,2026-12-04,Open-source Qiskit educational material translated into Japanese for NEDO Challenge Season-two participants
+IBM,qiskit-community,qiskit-community/qiskit-community.github.io,0,0,0,HTML,2026-10-29,2026-11-11,Redirects for relocated documentation
+IBM,IBM,IBM/ibm-quantum-style-guide,3,1,4,Gherkin,2023-02-02,2025-09-17,Quantum-specific documentation styleguide
+IBM,IBM,IBM/QEC-with-spin-qubits,3,2,1,Jupyter Notebook,2023-07-12,2025-09-18,Python scripts used to produce the results in https://arxiv.org/abs/2306.17786
+IBM,IBM,IBM/mlca,5,2,1,C,2024-05-23,2026-09-29,Module-Lattice Cryptographic Algorithms / Post Quantum Cryptographic Algorithms
+IBM,IBM,IBM/QSC-sign,0,0,1,JavaScript,2025-06-24,2025-09-18,A Quantum-Safe signature demo from the ZRL Security department
+IBM,IBM,IBM/lsf-quantum,2,4,1,Rust,2026-02-25,2026-11-27,Quantum computing extensions for the LSF workload manager
+IBM,IBM,IBM/embasi-qiskit-integration,1,2,1,Python,2026-07-21,2026-12-07,embasi-qiskit-integration
+GOOGLE,quantumlib,quantumlib/OpenFermion,1754,445,29,Python,2017-09-21,2026-12-03,Python package for compiling and analyzing quantum algorithms to simulate electronic structures.
+GOOGLE,quantumlib,quantumlib/OpenFermion-PySCF,118,46,4,Python,2017-09-21,2026-11-17,OpenFermion plugin to interface with the electronic structure package PySCF.
+GOOGLE,quantumlib,quantumlib/OpenFermion-Psi4,92,45,3,Python,2017-09-21,2026-11-17,OpenFermion plugin to interface with the electronic structure package Psi4.
+GOOGLE,quantumlib,quantumlib/Cirq,5109,1312,134,Python,2017-12-14,2026-12-07,"Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits."
+GOOGLE,quantumlib,quantumlib/qsim,719,222,51,C++,2020-01-27,2026-12-01,Fast C++ and Python library for state-vector simulation of quantum circuits.
+GOOGLE,quantumlib,quantumlib/ReCirq,309,135,19,Python,2020-03-12,2026-11-24,Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!
+GOOGLE,quantumlib,quantumlib/OpenFermion-FQE,72,26,10,Python,2020-04-01,2026-11-23,The Fermionic Quantum Emulator (FQE) is a fermionic simulation research tool specializing in quantum circuits emulating fermion dynamics.
+GOOGLE,quantumlib,quantumlib/Stim,862,251,121,C++,2021-02-19,2026-12-07,A fast stabilizer circuit library.
+GOOGLE,quantumlib,quantumlib/unitary,45,30,29,OpenQASM,2022-04-14,2026-11-01,Open-source API library providing common operations for adding quantum behaviors to games.
+GOOGLE,quantumlib,quantumlib/Qualtran,463,143,288,Python,2022-07-06,2026-11-12,Qᴜᴀʟᴛʀᴀɴ is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms.
+GOOGLE,quantumlib,quantumlib/.github,0,0,0,,2022-10-26,2026-06-21,
+GOOGLE,quantumlib,quantumlib/chromobius,49,12,6,Python,2023-10-15,2026-12-01,Open-source implementation of a Möbius decoder for color codes used in quantum error correction (QEC)
+GOOGLE,quantumlib,quantumlib/TypedUnits,10,10,7,Python,2024-09-09,2026-11-17,A fast units and dimensions library with support for static dimensionality checking and protobuffer serialization.
+GOOGLE,quantumlib,quantumlib/tesseract-decoder,124,37,36,C++,2025-03-11,2026-12-07,Search-based decoder for quantum error correction (QEC) written in C++ and Python.
+MICROSOFT TECH LICENSING,microsoft,microsoft/Picnic,168,48,3,C,2017-03-17,2023-06-12,Reference implementation of the Picnic post-quantum signature scheme
+MICROSOFT TECH LICENSING,microsoft,microsoft/PQCrypto-LWEKE,174,56,2,C,2017-12-01,2026-09-15,FrodoKEM: Learning with Errors Key Encapsulation. FrodoKEM is a family of key-encapsulation mechanisms that are designed to be conservative 
+MICROSOFT TECH LICENSING,microsoft,microsoft/PQCrypto-VPN,358,84,0,Perl,2018-01-31,2023-04-06,Post-quantum Cryptography VPN
+MICROSOFT TECH LICENSING,microsoft,microsoft/Reference-Guide-For-Quantum-Computing-A-Microsoft-Garage-Project,466,84,1,Jupyter Notebook,2020-07-09,2023-08-18,"This repository hosts the Reference Guide for Quantum Computing, a Microsoft Garage project"
+MICROSOFT TECH LICENSING,microsoft,microsoft/quantum-viz.js,48,15,27,TypeScript,2020-09-14,2024-01-13,quantum-viz.js is a configurable tool for rendering quantum circuits using pure HTML.
+MICROSOFT TECH LICENSING,microsoft,microsoft/azure-quantum-python,165,113,23,Python,2021-01-05,2026-10-13,The azure-quantum python package submits jobs to the Azure Quantum service.
+MICROSOFT TECH LICENSING,microsoft,microsoft/azure-quantum-tgp,55,21,3,Python,2022-08-02,2025-04-07,Code and notebooks to showcase experimental results from Azure Quantum hardware team
+MICROSOFT TECH LICENSING,microsoft,microsoft/qdk,1053,236,345,Rust,2023-01-26,2026-12-07,"Microsoft Quantum Development Kit, including the Q# programming language, resource estimator, and Quantum Katas"
+MICROSOFT TECH LICENSING,microsoft,microsoft/azure-quantum-parity-readout,29,14,8,Python,2025-02-11,2026-03-05,"Code accompanying the Nature publication ""Interferometric single-shot parity measurement in InAs-Al hybrid devices"""
+MICROSOFT TECH LICENSING,microsoft,microsoft/skala,276,42,2,Python,2025-06-05,2026-12-03,Skala exchange-correlation functional
+MICROSOFT TECH LICENSING,microsoft,microsoft/microsoft-quantum-tetron-lifetimes,6,6,0,Python,2025-09-03,2025-09-04,"Code accompanying the paper ""Distinct Lifetimes for X and Z Loop Measurements in a Majorana Tetron Device"""
+MICROSOFT TECH LICENSING,microsoft,microsoft/qdk-chemistry,81,43,76,C++,2025-10-14,2026-12-07,A high-performance toolkit for quantum and classical chemistry calculations.
+INTEL,intel,intel/intel-qs,263,77,15,C++,2020-02-21,2026-11-30,High-performance simulator of quantum circuits
+INTEL,intel,intel/quantum-application-building-blocks,9,5,0,C++,2024-11-12,2026-04-15,
+INTEL,intel,intel/quantum-sdk-docs,0,1,0,SCSS,2025-02-10,2026-03-05,
+FUJITSU,OpenQARP,OpenQARP/openqarp,91,11,10,Python,2026-09-14,2026-12-04,Open Quantum Application Research Package
+FUJITSU,OpenQARP,OpenQARP/lhc-qc-workshop-2026,1,0,0,,2026-09-16,2026-09-24,"Material for the LHC Quantum Computing Workshop @ Valencia, September 2026"
+FUJITSU,OpenQARP,OpenQARP/blog,0,0,0,HTML,2026-09-17,2026-12-07,Blog for OpenQARP
+FUJITSU,FujitsuResearch,FujitsuResearch/autoqubo,22,4,3,Python,2021-11-17,2024-01-17,"Automatic tool for converting a high-level description of an optimization problem, written in Python, into an equivalent QUBO."
+FUJITSU,FujitsuResearch,FujitsuResearch/QDD,0,0,0,,2023-11-09,2023-11-09,Decision Diagram based Quantum simulator
+FUJITSU,FujitsuResearch,FujitsuResearch/dbcquantum,0,0,0,Python,2024-10-23,2025-08-06,A Python framework for verifying quantum applications through assertions.
+FUJITSU,FujitsuResearch,FujitsuResearch/Stabilizer-Logical-Product-Ansatz,0,0,0,Jupyter Notebook,2025-09-16,2026-06-23,Stabilizer-Logical Product Ansatz for efficient gradient estimation in variational quantum algorithms
+FUJITSU,FujitsuResearch,FujitsuResearch/Geometrically-Local-Quantum-Kernel,0,0,0,Jupyter Notebook,2025-09-27,2026-10-27,
+FUJITSU,FujitsuResearch,FujitsuResearch/Iterative-Quantum-Feature-Maps,0,0,0,Jupyter Notebook,2026-02-13,2026-03-05,
+FUJITSU,FujitsuResearch,FujitsuResearch/mpe-uap,1,0,0,Python,2026-02-24,2026-02-27,Many-body Projected Ensemble framework for Universal Approximation Property of Learning Quantum Data Distribution
+FUJITSU,FujitsuResearch,FujitsuResearch/chaotic-qdm,0,1,0,Python,2026-02-24,2026-03-18,"Code implementation for the paper ""Learning Quantum Data Distribution via Chaotic Quantum Diffusion Model"""
+FUJITSU,FujitsuResearch,FujitsuResearch/early-ftqc-qpe-resource,1,0,0,Jupyter Notebook,2026-03-30,2026-03-30,"This repository contains the code and processed data used in  ""Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tole"
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda,83,18,2,C++,2018-01-07,2019-11-06,QPanda is Quantum Software Development Kit for quantum computing and quantum cloud service
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda-2,1205,113,19,C++,2018-06-05,2024-11-13,"QPanda 2 is an open source quantum computing framework developed by  OriginQC that can be used to build, run, and optimize quantum algorithm"
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/qurator-vscode,22,12,15,TypeScript,2019-01-17,2022-12-08,A general purpose quantum programming language.
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QRunes,23,3,1,Python,2019-06-10,2021-12-09,For QRunes Compiler and Language tutorial
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyQPanda-Toturial,41,24,2,Python,2019-07-04,2025-06-06,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda-Example,8,6,0,C++,2019-09-26,2021-07-15,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda-tutorial,9,12,2,Python,2020-04-29,2024-08-05,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/Qurator_manual,0,1,0,JavaScript,2020-06-22,2020-06-23,"This manual is suitable to the Qurator, which can guide how to get the software, how to install and use it."
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QML,0,1,0,,2020-07-01,2020-07-01,Quantum Machine Learning.
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyqpanda-tutirial-en,0,0,0,HTML,2021-10-19,2021-10-19,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/VQNET2.0-tutorial,12,10,13,Python,2022-02-08,2026-11-25,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/VQNET2.0-tutorial-en,3,4,0,Python,2022-03-22,2026-11-25,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/Quantum-programming-textbook,81,21,6,,2022-05-16,2022-06-03,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/Quantum_book,30,16,5,HTML,2022-10-19,2022-10-19,This documentation is suitable for quantum computing junior and senior learner
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyChemiQ-tutorial,2,1,0,Python,2023-02-03,2025-09-05,This is a tutorial for quantum computational chemistry package pyChemiQ
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyChemiQ,7,2,0,Python,2023-02-28,2025-02-06,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyqpanda-algorithm-tutorial,4,2,0,Python,2023-05-18,2023-05-19,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyChemiQ-tutorial-en,1,0,0,Python,2023-10-24,2025-10-28,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/BenchPress,3,0,0,OpenQASM,2025-01-10,2026-09-24,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda3-doc,2,3,0,CSS,2025-10-15,2025-10-16,QPanda3 is a quantum computing library designed to provide developers with tools and interfaces related to quantum computing.
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyqpanda-algorithm,105,97,90,Python,2026-01-27,2026-08-13,pyqpanda-algorithm 是由Origin Quantum开发的量子算法软件包，适配QPanda3框架，支持在金融、机器学习、组合优化、科学计算等领域广泛应用。现对算法包内13种关键算法开源，帮助用户快速提升开发效率。
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/qpanda3-runtime-mcp-server,3,2,0,Python,2026-04-16,2026-04-16,QPanda3 MCP Server
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/ITA-QML,0,0,0,Python,2026-05-15,2026-05-25,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyqpanda3-skill,8,0,0,Python,2026-08-07,2026-12-04,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/pyvqnet-skills,0,0,0,Shell,2026-09-08,2026-11-25,
+ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/quantum_computing_camp,3,1,1,Jupyter Notebook,2026-10-16,2026-10-16,
+RIGETTI,rigetti,rigetti/pyquil,1499,367,253,Python,2017-01-09,2026-12-03,A Python library for quantum programming using Quil.
+RIGETTI,rigetti,rigetti/rpcq,81,28,23,Common Lisp,2018-10-11,2023-05-30,The RPC framework and message specification for @rigetti Quantum Cloud Services.
+RIGETTI,rigetti,rigetti/forest-benchmarking,59,21,42,Python,2018-12-17,2024-10-18,"A library for quantum characterization, verification, validation (QCVV), and benchmarking using pyQuil."
+RIGETTI,rigetti,rigetti/docker-lisp,25,9,2,Dockerfile,2019-07-15,2023-05-19,"Docker image that contains SBCL, Quicklisp, and some QL libraries."
+RIGETTI,rigetti,rigetti/gym-forest,28,7,2,Python,2019-08-20,2022-12-27,Reinforcement learning environment for the classical synthesis of quantum programs. 
+RIGETTI,rigetti,rigetti/forest-notebook,13,6,2,Dockerfile,2019-10-07,2024-03-28,Interactive quantum programming with Forest & Jupyter.
+RIGETTI,rigetti,rigetti/qiskit-rigetti,20,8,17,Python,2021-06-23,2025-04-09,Qiskit provider serving Rigetti hardware & simulator backends.
+RIGETTI,rigetti,rigetti/quil-rs,22,13,93,Rust,2021-07-09,2026-11-30,Quil Parser & Program Builder
+RIGETTI,rigetti,rigetti/quil-qir,2,1,1,LLVM,2021-07-09,2021-07-21,Utilities for Integrating QIR with Quil
+RIGETTI,rigetti,rigetti/qcs-sdk-rust,15,4,71,Rust,2021-07-12,2026-11-04,Rust SDK for Rigetti Quantum Cloud Services (QCS)
+RIGETTI,rigetti,rigetti/qcs-sdk-c,3,1,4,Rust,2021-07-12,2022-08-11,C SDK for Rigetti Quantum Cloud Services (QCS)
+RIGETTI,rigetti,rigetti/qcs-api-client-python,3,6,1,Python,2021-08-26,2026-09-01,Python client for the QCS API
+RIGETTI,rigetti,rigetti/qcs-sdk-qir,12,3,11,Rust,2021-11-28,2025-10-01,Compile & Run Quantum Intermediate Representation (QIR) Programs on Rigetti Quantum Cloud Services (QCS)
+RIGETTI,rigetti,rigetti/pyquil-for-azure-quantum,3,1,3,HTML,2022-04-27,2025-01-17,Microsoft Azure cloud integration for pyQuil
+RIGETTI,rigetti,rigetti/qcs-api-client-rust,3,2,3,Rust,2022-08-05,2026-12-02,"Rust clients for Rigetti APIs. This project is a mirror, so no pull requests are accepted."
+RIGETTI,rigetti,rigetti/libquil-sys,1,0,14,Rust,2022-11-07,2026-10-08,Wrappers for Quil-Lang libraries
+RIGETTI,rigetti,rigetti/rigetti-pyo3,10,2,16,Rust,2022-12-15,2026-11-03,Utilities to support common patterns in pyo3-generated bindings
+RIGETTI,rigetti,rigetti/libquil,1,1,9,Common Lisp,2023-09-05,2026-08-26,
+RIGETTI,rigetti,rigetti/rigetti-resource-estimation,3,1,0,Python,2024-06-07,2026-02-06,Rigetti Resource Estimation (RRE) tool
+RIGETTI,rigetti,rigetti/quax,0,0,0,Python,2026-05-09,2026-11-06,A high-performance quantum information science library built on top of JAX.
+RIGETTI,rigetti,rigetti/todo-curator,0,0,19,Rust,2026-08-20,2026-12-07,Find and curate TODO comments that reference GitHub/GitLab issues
+RIGETTI,rigetti,rigetti/qcs-gha-infrastructure,0,0,3,Shell,2026-08-20,2026-12-07,Shared GitHub Actions and reusable workflows for QCS repositories
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dw_sa_chi,20,12,0,C++,2015-08-21,2017-10-12,Simulated annealing solvers
+D WAVE SYSTEMS,dwavesystems,dwavesystems/beartooth-demo,6,10,0,Python,2016-02-03,2017-01-25,
+D WAVE SYSTEMS,dwavesystems,dwavesystems/chimera-embedding,28,22,0,Python,2016-05-13,2019-06-25,
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dimod,142,94,160,Python,2017-08-18,2026-12-03,A shared API for QUBO/Ising samplers.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-graphs,93,63,37,Python,2017-08-24,2026-11-25,A package providing graphs and algorithms relevant to working with the D-Wave quantum computers.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/docs,49,28,8,Python,2017-09-26,2020-02-25,D-Wave Ocean Documentation
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-cloud-client,65,45,78,Python,2017-10-03,2026-12-04,A minimal implementation of the REST interface used to communicate with D-Wave Solver API (SAPI) servers.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-neal,65,45,5,Python,2017-10-12,2022-11-25,An implementation of a simulated annealing sampler for general Ising model graphs in C++ with a dimod Python wrapper.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/penaltymodel,20,22,6,Python,2017-11-03,2026-11-13,Utilities and interfaces for using penalty models.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/homebase,5,10,7,Python,2017-11-13,2022-02-16,platform independent access to user data folders.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-ocean-sdk,546,197,30,Python,2017-11-21,2026-12-04,Installer for D-Wave's Ocean tools
+D WAVE SYSTEMS,dwavesystems,dwavesystems/minorminer,53,48,34,Python,2017-12-22,2026-11-23,"minorminer is a heuristic tool for minor embedding: given a minor and target graph, it tries to find a mapping that embeds the minor into th"
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-system,100,69,88,Python,2018-02-19,2026-11-13,"An API for easily incorporating the D-Wave system as a sampler, either directly or through Leap's cloud-based hybrid samplers"
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-hybrid,91,54,29,Python,2018-08-03,2026-12-04,Hybrid Asynchronous Decomposition Sampler prototype framework.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-tabu,24,20,0,C++,2018-08-28,2022-11-25,Tabu solver for QUBO/Ising problems.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-greedy,5,13,2,Python,2019-08-02,2022-11-25,Greedy binary quadratic model solvers.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-inspector,9,19,16,Python,2019-11-15,2026-12-04,D-Wave Problem Inspector
+D WAVE SYSTEMS,dwavesystems,dwavesystems/leapide-docs,5,7,1,,2020-01-20,2021-12-10,LeapIDE documentation
+D WAVE SYSTEMS,dwavesystems,dwavesystems/hss-overview-benchmarks,4,5,0,,2020-02-25,2020-03-06,Benchmarks for the whitepaper D-Wave Hybrid Solver: An Overview (2020-02-25)
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-pimc,22,11,1,C++,2020-03-16,2020-03-20,
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-qiskit-plugin,39,22,5,Python,2020-06-26,2026-09-14,D-Wave Ocean plugin for IBM Qiskit.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-preprocessing,8,20,22,C++,2020-11-12,2026-12-01,Common preprocessing tools that can aid in solving binary quadratic models (BQM).
+D WAVE SYSTEMS,dwavesystems,dwavesystems/spin-boson-chain,5,4,2,Python,2021-08-20,2021-10-06,
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-samplers,22,24,9,Python,2022-03-09,2026-12-04,Classical algorithms for solving binary quadratic models
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-gate,17,15,1,Python,2022-06-02,2026-12-04,dwave-gate provides the functionality for generating quantum circuit description language (QCDL) programs.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/ocean-docker,5,7,4,Dockerfile,2022-07-15,2026-09-16,Ocean docker images generator
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-scikit-learn-plugin,18,16,11,Python,2023-03-02,2026-01-14,A plugin to scikit-learn for quantum-classical hybrid solving
+D WAVE SYSTEMS,dwavesystems,dwavesystems/shimming-tutorial,6,6,1,Python,2023-04-05,2025-04-24,
+D WAVE SYSTEMS,dwavesystems,dwavesystems/ocean-dev-docker,1,2,2,Dockerfile,2023-10-05,2026-09-16,ocean-dev docker images source
+D WAVE SYSTEMS,dwavesystems,dwavesystems/ocean-devcontainer,1,2,0,,2023-10-12,2024-07-27,devcontainer.json for Ocean development environment
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-optimization,32,38,64,C++,2024-06-10,2026-12-07,Enables the formulation of nonlinear models for industrial optimization problems.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-pytorch-plugin,41,26,21,Python,2025-02-07,2026-11-30,D-Wave PyTorch plugin for quantum-classical hybrid ML.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-experimental,4,9,7,Python,2025-07-02,2026-11-18,Ocean utilities to support advanced QPU prototype features.
+D WAVE SYSTEMS,dwavesystems,dwavesystems/dwave-theme,1,2,1,Python,2025-09-18,2026-09-28,"A centralized visual theme package for D-Wave projects: brand color palettes and matplotlib styling for Dash demos, applications, and docume"
+IONQ,ionq,ionq/skku,7,2,0,Jupyter Notebook,2021-02-01,2023-07-17,
+IONQ,ionq,ionq/blqs,41,8,4,Python,2021-06-03,2026-08-03,Python building blocks for quantum computing and domain specific languages.
+IONQ,ionq,ionq/forte_benchmarking,1,0,0,HTML,2022-05-14,2022-05-17,Simple initial benchmarking of IonQ Forte
+IONQ,ionq,ionq/forte-benchmarking,0,0,0,HTML,2022-05-17,2022-05-17,Simple initial benchmarking of IonQ Forte
+IONQ,ionq,ionq/forte_aq29_data,6,1,0,OpenQASM,2023-08-08,2023-08-10,
+IONQ,ionq,ionq/torchquantum-dist,7,2,1,Python,2025-01-10,2026-08-05,A reimplementation of torchquantum using DTensor (distributed tensor) for multi-GPU quantum statevector simulation for QML workflows
+IONQ,ionq,ionq/ionq-core,7,16,11,Python,2026-04-08,2026-11-16,A client library for accessing IonQ Cloud Platform API
+1QB INFORMATION TECH,1QB-Information-Technologies,1QB-Information-Technologies/COOL,13,7,2,C,2020-03-25,2020-06-18,Controlled Online Optimization Learning (COOL): Finding the Ground State of Spin Hamiltonians with Reinforcement Learning (arXiv:2003.00011)
+1QB INFORMATION TECH,1QB-Information-Technologies,1QB-Information-Technologies/NEM,9,6,0,Python,2021-08-26,2022-07-06,Neural Error Mitigation of Near-Term Quantum Simulations (arXiv:2105.08086)
+1QB INFORMATION TECH,1QB-Information-Technologies,1QB-Information-Technologies/ccvm,11,0,41,Python,2022-11-29,2024-07-25,Solve continuous non-convex optimization problems with Coherent Continous-Variable Machine (CCVM) architectures and solvers
+1QB INFORMATION TECH,1QB-Information-Technologies,1QB-Information-Technologies/quicc-mimo-qubo-instances,1,0,0,,2025-09-10,2026-05-14,
+QUANTINUUM,Quantinuum,Quantinuum/pytket-docs,334,87,15,Jupyter Notebook,2018-07-11,2026-12-04,User manual and example notebooks for the pytket quantum computing toolkit
+QUANTINUUM,Quantinuum,Quantinuum/tmp-postgrust,7,4,4,Rust,2020-02-03,2026-06-25,
+QUANTINUUM,Quantinuum,Quantinuum/tket_benchmarking,16,4,4,OpenQASM,2020-03-09,2020-08-26,Scripts and circuits for benchmarking tket
+QUANTINUUM,Quantinuum,Quantinuum/architecture-aware-phasepoly-synth,4,3,1,OpenQASM,2020-03-23,2022-06-22,"This repository contains the source code to replicate the results from the paper  ""Architecture-aware phase polynomial synthesis for NISQ de"
+QUANTINUUM,Quantinuum,Quantinuum/pypig,3,1,0,Python,2020-07-17,2020-12-07,Simple command line tool for managing private pypiserver
+QUANTINUUM,Quantinuum,Quantinuum/diesel-tracing,23,19,9,Rust,2020-08-10,2026-03-19,Connection telemetry middleware for diesel and tracing
+QUANTINUUM,Quantinuum,Quantinuum/IronBridge.Libs.LibOQS,2,1,0,Makefile,2021-02-11,2021-07-21,open-quantum-safe/liboqs - Open source C library for quantum-safe cryptographic algorithms
+QUANTINUUM,Quantinuum,Quantinuum/qnlp_lorenz_etal_2021_resources,30,14,0,Jupyter Notebook,2021-02-26,2023-07-20,Code and resources for the Lorenz et al. (2021) QNLP paper
+QUANTINUUM,Quantinuum,Quantinuum/public_test,1,1,0,,2021-04-27,2021-04-27,Repository to test public access
+QUANTINUUM,Quantinuum,Quantinuum/IronBridge.Libs.PDFWriter,1,1,0,C,2021-05-01,2021-05-01,
+QUANTINUUM,Quantinuum,Quantinuum/IronBridge.Libs.Nist_PQC_Algorithms,4,1,0,C,2021-05-01,2021-10-06,Nist Post-Quantum Cryptography (PQC) Algorithms used by RestServerCpp
+QUANTINUUM,Quantinuum,Quantinuum/Qermit,49,13,66,Python,2021-05-27,2026-04-07, Python module for running error-mitigation protocols with the pytket quantum SDK
+QUANTINUUM,Quantinuum,Quantinuum/random_test,6,3,0,Shell,2021-08-18,2025-03-24,This repository contains some scripts to help you install and run statistical tests of randomness.
+QUANTINUUM,Quantinuum,Quantinuum/tket,319,72,96,C++,2021-09-13,2026-12-07,"Source code for the TKET quantum compiler, Python bindings and utilities"
+QUANTINUUM,Quantinuum,Quantinuum/concepts-vae,3,1,0,Python,2021-09-27,2022-11-21,Concepts VAE
+QUANTINUUM,Quantinuum,Quantinuum/lambeq,549,130,34,Python,2021-10-10,2026-09-01,A high-level Python library for Quantum Natural Language Processing
+QUANTINUUM,Quantinuum,Quantinuum/Quanthoven,41,8,0,Jupyter Notebook,2021-10-29,2021-11-10,
+QUANTINUUM,Quantinuum,Quantinuum/EQTC-TKET-TUTORIAL,2,3,0,HTML,2021-11-30,2022-04-05,Jupyter notebooks from EQTC 2021 TKET tutorial.
+QUANTINUUM,Quantinuum,Quantinuum/simplex,5,1,2,C++,2021-12-10,2024-01-15,A fast simulator for Clifford circuits
+QUANTINUUM,Quantinuum,Quantinuum/pytket-dqc,18,7,11,Python,2021-12-20,2026-06-01,
+QUANTINUUM,Quantinuum,Quantinuum/tket-qir,3,1,0,Rust,2022-01-27,2022-03-31,
+QUANTINUUM,Quantinuum,Quantinuum/tket2,65,25,208,Rust,2022-02-04,2026-12-07,The TKET quantum compiler
+QUANTINUUM,Quantinuum,Quantinuum/qvtsim,3,1,0,Python,2022-03-22,2022-07-18,Methods for simulating quantum volume tests and comparing confidence interval constructions.
+QUANTINUUM,Quantinuum,Quantinuum/tcd2022,1,1,0,Jupyter Notebook,2022-03-30,2022-03-30,
+QUANTINUUM,Quantinuum,Quantinuum/ethz-hackathon22,1,2,0,OpenQASM,2022-04-06,2022-04-07,The TKET challenges for the QEC Hackathon @ ETH. 8th-10th April 2022
+QUANTINUUM,Quantinuum,Quantinuum/pytket-circuit-renderer,6,2,8,Vue,2022-05-17,2026-12-07,
+QUANTINUUM,Quantinuum,Quantinuum/tket-json-rs,4,4,12,Rust,2022-05-18,2026-11-09,Rust data structure for serialising/deserialising TKET Circuit JSON v1
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-publications,6,6,0,TeX,2022-05-26,2026-07-17,A repository for holding a list of all Quantinuum publications.
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-hardware-specifications,40,3,0,Jupyter Notebook,2022-06-09,2025-09-17,Repository for sharing Quantinuum's hardware specifications data
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-hardware-quantum-volume,39,4,2,Jupyter Notebook,2022-06-23,2025-09-18,Repository for sharing Quantinuum's Quantum Volume data
+QUANTINUUM,Quantinuum,Quantinuum/pytket-quantinuum,38,20,9,Python,2022-07-11,2026-11-11,"pytket-quantinuum, extensions for pytket quantum SDK"
+QUANTINUUM,Quantinuum,Quantinuum/qujax,77,14,22,Python,2022-07-18,2026-11-09,Simulating quantum circuits with JAX
+QUANTINUUM,Quantinuum,Quantinuum/pytket-qir,10,3,9,LLVM,2022-07-18,2026-12-01,Public repo for the pytket-qir package
+QUANTINUUM,Quantinuum,Quantinuum/pytket-qujax,9,4,12,Python,2022-07-22,2026-05-11,
+QUANTINUUM,Quantinuum,Quantinuum/pytket-braket,4,2,6,Python,2022-07-28,2026-11-09,"pytket-braket, extensions for pytket quantum SDK"
+QUANTINUUM,Quantinuum,Quantinuum/pytket-iqm,5,7,2,Python,2022-07-28,2026-11-20,"pytket-iqm, extensions for pytket quantum SDK"
+QUANTINUUM,Quantinuum,Quantinuum/qalypso_2022,4,1,0,Jupyter Notebook,2022-08-23,2022-09-07,"Repository for presentations, notebooks and hackathon exercises from the Qalyspo summer school 2022"
+QUANTINUUM,Quantinuum,Quantinuum/IEEE_Quantum_Week,4,2,1,HTML,2022-09-09,2022-09-24,TKET and Qermit Tutorial
+QUANTINUUM,Quantinuum,Quantinuum/grid_synthesis,2,1,1,Rust,2022-09-13,2023-04-14,Implementing Ross/Selinger's z-rotation synthesis (1403.2975v3) in Rust for real-time profiling purposes. 
+QUANTINUUM,Quantinuum,Quantinuum/pytket-aqt,5,5,9,Python,2022-10-05,2026-08-10,"pytket-aqt, extensions for pytket quantum SDK "
+QUANTINUUM,Quantinuum,Quantinuum/pytket-projectq,1,1,1,Python,2022-10-05,2026-11-20,"pytket-projectq, extensions for pytket quantum SDK "
+QUANTINUUM,Quantinuum,Quantinuum/pytket-qiskit,22,18,32,Python,2022-10-05,2026-10-15,"pytket-qiskit, extensions for pytket quantum SDK "
+QUANTINUUM,Quantinuum,Quantinuum/pytket-qulacs,2,2,3,Python,2022-10-05,2026-05-11,"pytket-qulacs, extensions for pytket quantum SDK "
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis,25,9,59,Rust,2022-10-13,2026-12-07,Tierkreis Hybrid Workflow Management System
+QUANTINUUM,Quantinuum,Quantinuum/protoc-gen-pyproject,3,1,1,Python,2022-10-21,2023-07-24,A simple protoc plugin to copy and expand python project files.
+QUANTINUUM,Quantinuum,Quantinuum/portgraph,18,6,14,Rust,2022-11-18,2026-12-07,Directed graph with first-level ports in Rust.
+QUANTINUUM,Quantinuum,Quantinuum/Constant-Scaling-Quantum-Gradient-Estimation,3,1,0,Jupyter Notebook,2022-11-24,2024-01-19,
+QUANTINUUM,Quantinuum,Quantinuum/QO.CLI,2,1,0,C++,2023-01-18,2023-02-27,
+QUANTINUUM,Quantinuum,Quantinuum/Clifford_BFS,2,2,1,Julia,2023-01-20,2024-10-21,A Julia library for generating small Clifford circuits that perform input stabiliser transformations with the minimum number of gates. 
+QUANTINUUM,Quantinuum,Quantinuum/hidden_inverse_exp,1,1,0,Jupyter Notebook,2023-02-06,2025-03-07,"Implementation of the ""hidden inverse"" coherent error cancellation method in pytket. "
+QUANTINUUM,Quantinuum,Quantinuum/text_to_discocirc,7,2,15,Jupyter Notebook,2023-02-23,2024-08-01,
+QUANTINUUM,Quantinuum,Quantinuum/neural_discocirc,4,2,0,Python,2023-02-23,2023-08-09,
+QUANTINUUM,Quantinuum,Quantinuum/pytket-offline-renderer,1,1,0,Python,2023-02-28,2026-10-01,Offline renderer extension to pytket.
+QUANTINUUM,Quantinuum,Quantinuum/cryptomite,35,10,5,Python,2023-03-14,2026-11-26,Python library of efficient and numerically-precise randomness extractors
+QUANTINUUM,Quantinuum,Quantinuum/hugr,75,19,247,Rust,2023-03-16,2026-12-07,Hierarchical Unified Graph Representation for quantum and classical programs
+QUANTINUUM,Quantinuum,Quantinuum/Qermit_Trieste_Hackathon_2023,2,3,0,Jupyter Notebook,2023-04-17,2023-04-18,Notebooks and slides related to the Qermit presentation.
+QUANTINUUM,Quantinuum,Quantinuum/Trieste_Hackathon_Chemistry,3,3,0,Jupyter Notebook,2023-04-19,2023-04-22,
+QUANTINUUM,Quantinuum,Quantinuum/pyscf-ac0,7,3,4,Fortran,2023-04-21,2025-06-23,PySCF extension implementing CAS-AC0
+QUANTINUUM,Quantinuum,Quantinuum/pytket-cutensornet,18,2,12,Python,2023-04-24,2026-09-01,cuTensorNet Python API extensions for pytket quantum SDK
+QUANTINUUM,Quantinuum,Quantinuum/guppylang,161,51,227,Python,2023-04-24,2026-12-07,Pythonic quantum-classical programming language
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-hardware-h2-benchmark,6,1,0,Jupyter Notebook,2023-05-05,2023-05-10,H2 benchmarking data
+QUANTINUUM,Quantinuum,Quantinuum/random-circuit-sampling,14,3,0,OpenQASM,2023-05-11,2026-04-01,
+QUANTINUUM,Quantinuum,Quantinuum/Running-on-backends,1,1,0,Jupyter Notebook,2023-05-17,2023-06-27,Tutorials to give an overview of how to run circuits on real devices
+QUANTINUUM,Quantinuum,Quantinuum/phayes,7,3,15,Python,2023-05-22,2023-07-11,Easy and efficient Bayesian quantum phase estimation
+QUANTINUUM,Quantinuum,Quantinuum/qbm_benchmark_dataset,4,1,2,Jupyter Notebook,2023-05-24,2024-05-17,A simple python package to benchmark Quantum Boltzmann Machine models using Stochastic Gradient Descent. Based on the quantum many-body phys
+QUANTINUUM,Quantinuum,Quantinuum/pytket-dqc_experiment_data,1,1,0,,2023-05-24,2023-05-24,
+QUANTINUUM,Quantinuum,Quantinuum/classification-with-qttn,6,2,0,Python,2023-06-23,2025-02-27,
+QUANTINUUM,Quantinuum,Quantinuum/LatticeSurgeryCCZStateExample.jl,1,1,0,Julia,2023-07-04,2024-01-30,
+QUANTINUUM,Quantinuum,Quantinuum/pytemplate,3,1,0,Python,2023-07-17,2026-12-01,Template repo for Python projects
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-viz,2,1,3,JavaScript,2023-07-19,2023-08-01,Interactive Tierkreis graph vizualizer that runs in your browser.
+QUANTINUUM,Quantinuum,Quantinuum/qsim_summerschool,2,2,0,Jupyter Notebook,2023-08-04,2023-08-05,
+QUANTINUUM,Quantinuum,Quantinuum/timeseries-qmc,2,2,0,Python,2023-08-08,2023-08-10,
+QUANTINUUM,Quantinuum,Quantinuum/hugr-mlir,2,1,7,CMake,2023-08-24,2024-01-19,
+QUANTINUUM,Quantinuum,Quantinuum/phir,5,2,1,Python,2023-09-22,2026-12-07,PHIR (PECOS High-level Intermediate Representation) Spec and data model
+QUANTINUUM,Quantinuum,Quantinuum/pytket-phir,8,2,1,Python,2023-09-26,2026-12-01,pytket-phir is a circuit analyzer and translator from pytket to PHIR.
+QUANTINUUM,Quantinuum,Quantinuum/PerOpQ,2,3,8,Python,2023-10-17,2024-09-20,Perturbative Optimization for Hamiltonian Simulation
+QUANTINUUM,Quantinuum,Quantinuum/qnexus,26,7,12,Python,2023-10-20,2026-12-03,Python client for the Quantinuum Nexus Quantum Computing Platform
+QUANTINUUM,Quantinuum,Quantinuum/pytket-pecos,1,2,1,Python,2023-11-16,2026-10-19,Emulation of pytket circuits using PECOS
+QUANTINUUM,Quantinuum,Quantinuum/peptide-binding-classification-on-quantum-computers,4,5,0,Python,2023-11-26,2023-11-26,
+QUANTINUUM,Quantinuum,Quantinuum/benchmarking_cuTN,2,1,0,Python,2023-12-08,2024-05-14,Repository of benchmarks of pytket-cutensornet against other TN libraries
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-ui,13,4,3,TypeScript,2023-12-13,2026-11-12,Design tokens and React components for Quantinuum
+QUANTINUUM,Quantinuum,Quantinuum/pytket-benchmarking-store,1,1,1,Python,2023-12-22,2025-07-15,A store of circuits for use with pytket-benchmarking
+QUANTINUUM,Quantinuum,Quantinuum/One_Bit_Addition_Density_Matrix_Simulation,1,1,0,OpenQASM,2024-01-03,2024-01-03,Code to replicate claims about fidelity between ideal and fault-tolerantly-produced CCZ states from https://arxiv.org/abs/2309.09893
+QUANTINUUM,Quantinuum,Quantinuum/guppy-runner,2,2,4,Python,2024-01-09,2024-02-01,Compiler driver for Guppy
+QUANTINUUM,Quantinuum,Quantinuum/One_Bit_Addition_Raw_Data,1,1,0,,2024-01-12,2024-04-18,Raw web API output related to Table 1 from https://arxiv.org/abs/2309.09893
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-hardware-aq-data,2,1,0,,2024-02-05,2024-02-05,This repository contains data from algorithmic qubits benchmarking on Quantinuum hardware. 
+QUANTINUUM,Quantinuum,Quantinuum/ocvqc-py,3,1,7,Python,2024-02-19,2026-06-19,
+QUANTINUUM,Quantinuum,Quantinuum/simple_tket2_mbqcification,2,1,0,Rust,2024-02-21,2024-02-29,Implementation of a simple MBQCification pass in TKET2.
+QUANTINUUM,Quantinuum,Quantinuum/hugr_validator,1,1,0,Rust,2024-03-22,2024-04-26,Parse and validate a hugr from encoded in JSON
+QUANTINUUM,Quantinuum,Quantinuum/Quantinuum-hackathons,3,1,0,Jupyter Notebook,2024-04-09,2026-08-17,Getting started notebooks for Quantinuum hackathons
+QUANTINUUM,Quantinuum,Quantinuum/h-series-spring-2024-workshop,5,2,0,Jupyter Notebook,2024-04-23,2024-05-29,Collection of examples used for the H-Series Spring 2024 Workshop
+QUANTINUUM,Quantinuum,Quantinuum/ethz-hack-24,2,8,0,OpenQASM,2024-04-30,2024-05-04,ETH Quantum Hackathon 2024 -- w/ Quantinuum
+QUANTINUUM,Quantinuum,Quantinuum/hugr-passes,1,1,0,Rust,2024-05-22,2024-05-22,
+QUANTINUUM,Quantinuum,Quantinuum/qnexus-demo,3,1,0,Jupyter Notebook,2024-05-27,2024-05-27,
+QUANTINUUM,Quantinuum,Quantinuum/Quixer,39,13,1,Python,2024-06-06,2025-06-20,"Code repository for the preprint ""Quixer: A Quantum Transformer Model"""
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-frontend-take-home,2,1,0,TypeScript,2024-06-07,2024-06-07,
+QUANTINUUM,Quantinuum,Quantinuum/SSIP,13,3,4,Python,2024-06-26,2024-07-18,
+QUANTINUUM,Quantinuum,Quantinuum/parens,1,1,1,Rust,2024-06-26,2024-08-19,Rust library for parsing and printing s-expressions
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-sphinx,3,2,3,CSS,2024-07-01,2026-04-09,Quantinuum branded templates and assets for Sphinx documentation.
+QUANTINUUM,Quantinuum,Quantinuum/hugrverse-actions,2,2,4,Python,2024-07-12,2026-11-30,Reusable worflows for projects in the hugrverse
+QUANTINUUM,Quantinuum,Quantinuum/h-series-august-2024-workshop,4,3,0,Jupyter Notebook,2024-07-16,2024-08-11,H-Series workshop for ORNL: 2024
+QUANTINUUM,Quantinuum,Quantinuum/brat,8,1,77,Haskell,2024-07-22,2026-12-07,
+QUANTINUUM,Quantinuum,Quantinuum/pytket-docs-theming,2,2,0,Python,2024-08-23,2026-10-28,Shared configuation files for pytket documentation
+QUANTINUUM,Quantinuum,Quantinuum/lambeq-docs,6,9,5,TypeScript,2024-08-28,2026-10-01,User manual and example notebooks for the lambeq QNLP library
+QUANTINUUM,Quantinuum,Quantinuum/Qubitserf,12,1,1,Python,2024-08-29,2026-10-23,
+QUANTINUUM,Quantinuum,Quantinuum/H-Series-September-IEEE-Tutorial,1,1,0,Jupyter Notebook,2024-09-03,2024-09-16,"Collection of jupyter notebooks for IEEE Tutorial in Montreal, September 2024"
+QUANTINUUM,Quantinuum,Quantinuum/ocvqc-data,1,1,0,Mathematica,2024-09-30,2024-10-17,
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-docs-ui-libraries,0,0,0,,2024-12-13,2024-12-13,Contains Quantinuum Documentation React library and Sphinx theme
+QUANTINUUM,Quantinuum,Quantinuum/mvsp,2,1,0,Jupyter Notebook,2024-12-20,2025-04-11,Code for Quantum state preparation for multivariate functions
+QUANTINUUM,Quantinuum,Quantinuum/hugr-qir,4,0,31,LLVM,2025-01-09,2026-12-07,A tool for converting Guppy/HUGR to QIR
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-qircheck,1,0,4,LLVM,2025-01-22,2026-12-07,Package to validate QIR
+QUANTINUUM,Quantinuum,Quantinuum/qtnm-tts,0,0,0,Jupyter Notebook,2025-01-27,2025-01-31,
+QUANTINUUM,Quantinuum,Quantinuum/dummy,0,0,0,HTML,2025-02-03,2025-02-12,
+QUANTINUUM,Quantinuum,Quantinuum/hugr-phase-fold,1,0,0,Python,2025-02-13,2025-07-11,Prototype of a phase folding pass across Hugr control flow
+QUANTINUUM,Quantinuum,Quantinuum/jones-polynomial,3,0,0,Jupyter Notebook,2025-02-25,2025-03-10,"The code and data accompanying the paper ""Less quantum, more advantage"""
+QUANTINUUM,Quantinuum,Quantinuum/tket-conan-index,0,0,0,Python,2025-03-13,2026-11-26,
+QUANTINUUM,Quantinuum,Quantinuum/qec_qpe_chem,9,1,0,Python,2025-03-18,2026-10-23,
+QUANTINUUM,Quantinuum,Quantinuum/flag_at_origin_paper,1,1,1,Jupyter Notebook,2025-03-24,2026-08-20,Provides the numerical results presented in the paper for reproducibility. It includes the FT circuits constructed for various CSS codes.
+QUANTINUUM,Quantinuum,Quantinuum/LogicalMemoryData,0,0,0,,2025-03-26,2025-03-26,"Contains all data and qasm from the [[10,1,4]] logical memory experiment"
+QUANTINUUM,Quantinuum,Quantinuum/circuit-benchmarks-guppy,1,1,2,Jupyter Notebook,2025-05-15,2026-12-02,"A repository for benchmarking of quantum gates and circuits, written in Guppy"
+QUANTINUUM,Quantinuum,Quantinuum/benchmarking_pytket_cutensornet,1,0,0,Python,2025-05-27,2025-07-14,This repository contains the scripts and results for the submission of pytket-cutensornet to the simulator benchmarking challenge.
+QUANTINUUM,Quantinuum,Quantinuum/PE_polytope_approximation,1,0,0,Jupyter Notebook,2025-06-04,2025-06-12,Codes for finite-data analysis of DI randomness verification using Probability Estimation and Polytope-approximation Algorithms
+QUANTINUUM,Quantinuum,Quantinuum/hw-demo-unit,1,0,0,C++,2025-06-10,2025-09-02,Arduino code for marketing hardware demo unit
+QUANTINUUM,Quantinuum,Quantinuum/Magic-H6,5,3,0,Jupyter Notebook,2025-06-12,2025-06-17,Scripts and experimental data for fault-tolerant H6 magic state paper
+QUANTINUUM,Quantinuum,Quantinuum/pytket-custatevec,3,0,5,Python,2025-06-13,2026-08-21,cuStateVec Python API extensions for pytket quantum SDK 
+QUANTINUUM,Quantinuum,Quantinuum/selene,35,10,31,Python,2025-06-19,2026-12-07,Quantinuum's emulator for hybrid quantum computation
+QUANTINUUM,Quantinuum,Quantinuum/qcorrect,0,0,6,Python,2025-07-02,2025-11-18,Quantinuum error correction tools
+QUANTINUUM,Quantinuum,Quantinuum/lindblad_engineering_circuits,1,0,0,,2025-07-05,2025-07-10,"Circuits used in numerical results of the manuscript ""Lindblad engineering for quantum Gibbs state preparation under the eigenstate thermali"
+QUANTINUUM,Quantinuum,Quantinuum/csd_codes,0,0,0,Jupyter Notebook,2025-07-09,2026-05-05,
+QUANTINUUM,Quantinuum,Quantinuum/fulls-seldom-differ,0,0,0,Haskell,2025-07-11,2025-07-11,"Implementation and Formalisation for the paper ""Fulls Seldom Differ"""
+QUANTINUUM,Quantinuum,Quantinuum/public_tn_sim_challenge_results,3,0,0,Python,2025-07-14,2025-07-26,Public repository with the results from the tensor network simulation challenge.
+QUANTINUUM,Quantinuum,Quantinuum/tket2-dataflow,0,0,0,Rust,2025-07-18,2026-08-19,Prototyping of dataflow analysis in tket2
+QUANTINUUM,Quantinuum,Quantinuum/pytket-workflows,1,0,1,Python,2025-08-19,2026-11-27,ci workflows for pytket + extensions
+QUANTINUUM,Quantinuum,Quantinuum/guppy-docs,4,3,19,Markdown,2025-08-19,2026-12-07,Documentation for the Guppy programming language
+QUANTINUUM,Quantinuum,Quantinuum/hugr-jeff,1,0,1,Rust,2025-08-20,2025-08-27,
+QUANTINUUM,Quantinuum,Quantinuum/QUARK-plugin-quantinuum,0,0,0,Python,2025-09-01,2026-06-24,QUARK Plugin implementing benchmarks from Quantinuum
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-riken,2,0,5,Python,2025-09-15,2026-03-12,Fugaku specific Tierkreis executors and workers
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-spack,0,0,0,Python,2025-09-19,2025-09-29,Spack definitions for tierkreis and tierkreis related packages
+QUANTINUUM,Quantinuum,Quantinuum/Quetchup,3,0,0,C++,2025-09-29,2026-02-17,Phase accurate Clifford simulator
+QUANTINUUM,Quantinuum,Quantinuum/spd,2,0,0,Python,2025-10-12,2026-11-11,
+QUANTINUUM,Quantinuum,Quantinuum/qir-formatter,1,2,2,Rust,2025-10-17,2026-10-23,Formats results to the QIR Labeled Output Schema spec
+QUANTINUUM,Quantinuum,Quantinuum/tket2-seadog-wheels,0,0,0,,2025-10-20,2025-10-31,Dummy repo with compiled binary wheels of tket2 that include the work-in-progress seadog optimiser
+QUANTINUUM,Quantinuum,Quantinuum/tket-seadog,0,0,0,,2025-10-30,2025-10-30,A distributed optimiser for local rewrites-based graph optimisation
+QUANTINUUM,Quantinuum,Quantinuum/guppy-gpu,2,0,1,Python,2025-11-03,2026-07-20,Realtime GPU decoding with Guppy
+QUANTINUUM,Quantinuum,Quantinuum/sg-workshop2024,1,0,0,Jupyter Notebook,2025-11-11,2025-12-07,Notebooks for SC25
+QUANTINUUM,Quantinuum,Quantinuum/tket-extension-template,2,0,11,Rust,2025-11-25,2026-05-11,Template for a rust-based tket/hugr project with python bindings
+QUANTINUUM,Quantinuum,Quantinuum/tket_gridsynth_ext,0,0,8,Rust,2025-11-26,2026-02-23,Adding an existing open-source rust implementation of the gridsynth algorithm to TKET2 as an extension.
+QUANTINUUM,Quantinuum,Quantinuum/MQBC_to_Quantinuum_stack,0,0,0,Jupyter Notebook,2025-12-01,2025-12-05,
+QUANTINUUM,Quantinuum,Quantinuum/phase-polynomial-sat-solver,0,1,1,QuakeC,2025-12-08,2025-12-08,
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-emulators-error-model,0,0,0,,2025-12-17,2025-12-17,Error Model Parameters for Quantinuum Emulators
+QUANTINUUM,Quantinuum,Quantinuum/QUARK-plugin-hamiltonian-simulation,0,0,1,Python,2025-12-18,2026-06-24,Implementation of Hamiltonian simulation benchmarks for the QUARK framework
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-riken-starter,0,0,0,Python,2026-01-12,2026-03-12,Example projects and workflows for using Tierkreis on Fugaku
+QUANTINUUM,Quantinuum,Quantinuum/qir-qis,4,1,7,Rust,2026-01-21,2026-12-03,QIR to Quantinuum QIS Translator
+QUANTINUUM,Quantinuum,Quantinuum/rupauli,0,0,0,,2026-01-21,2026-01-21,
+QUANTINUUM,Quantinuum,Quantinuum/docs-sample-project,0,0,0,TypeScript,2026-02-09,2026-02-09,
+QUANTINUUM,Quantinuum,Quantinuum/Deep-Learning-Approaches-to-Quantum-Error-Mitigation,1,0,0,Jupyter Notebook,2026-02-10,2026-03-02,Repository for https://www.arxiv.org/abs/2601.14226
+QUANTINUUM,Quantinuum,Quantinuum/Quirk_InQuanto_workshop,1,1,0,Jupyter Notebook,2026-02-12,2026-02-14,Slides and notebooks for InQuanto workshops (14/02/2026)
+QUANTINUUM,Quantinuum,Quantinuum/Quirk_Guppy_workshop,0,2,0,Jupyter Notebook,2026-02-12,2026-02-14,Slides and notebooks for Guppy workshop (14/02/2026)
+QUANTINUUM,Quantinuum,Quantinuum/rl-for-adaptive-circuit-optimisation,2,0,0,Python,2026-02-26,2026-10-20,Repository containing code relevant for reproducing the results of [Reinforcement Learning for Adaptive Composition of Quantum Circuit Optim
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum.github.io,0,0,0,HTML,2026-02-27,2026-02-27,
+QUANTINUUM,Quantinuum,Quantinuum/quantum-algo-discovery-for-molecular-ground-states,0,0,0,Python,2026-03-02,2026-04-02,Automated near-term quantum algorithm discovery for molecular ground states
+QUANTINUUM,Quantinuum,Quantinuum/zixy,11,4,38,Rust,2026-03-05,2026-12-04,Quantinuum's high performance library for the manipulation of Pauli strings and other quantum algebraic objects.
+QUANTINUUM,Quantinuum,Quantinuum/hugrverse-env,0,0,1,Dockerfile,2026-03-17,2026-11-24,CI environment bootstrapping for hugrverse projects.
+QUANTINUUM,Quantinuum,Quantinuum/Helios-paper-data,1,2,0,Jupyter Notebook,2026-04-06,2026-04-15,A repository for code and data availability for the Helios-1 paper
+QUANTINUUM,Quantinuum,Quantinuum/SyQMA,14,0,0,Python,2026-04-08,2026-04-22,"The repository implements the strong simulation of universal quantum circuits exactly, analytically, and memory-efficiently, particularly ta"
+QUANTINUUM,Quantinuum,Quantinuum/guppyft,10,3,41,Python,2026-04-09,2026-12-07,Tools for fault-tolerant quantum computing in the Guppy language
+QUANTINUUM,Quantinuum,Quantinuum/hugr-polyhedral,1,0,0,Python,2026-06-08,2026-07-09,Polyhedral compilation for HUGR programs
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-tutorial,3,0,0,Jupyter Notebook,2026-06-17,2026-07-20,
+QUANTINUUM,Quantinuum,Quantinuum/sg_grand_challenge,3,0,0,Python,2026-08-27,2026-09-01,This repository contains code samples to support users during the Quantinuum Singapore Grand Challenge
+QUANTINUUM,Quantinuum,Quantinuum/quops-implementations,8,1,0,Jupyter Notebook,2026-09-09,2026-09-14,Implementations of QUOPS in Guppy and pytket
+QUANTINUUM,Quantinuum,Quantinuum/guppyalgos,12,1,80,Python,2026-09-10,2026-12-07,Reusable primitives for composing abstract quantum algorithms in Guppy.
+QUANTINUUM,Quantinuum,Quantinuum/MeasurementEfficientEnergyEstimatorDataCode,0,0,0,Python,2026-10-21,2026-11-12,"Open data, Shot processing scripts, and figure plotting scripts accompanying https://arxiv.org/abs/2610.26689"
+QUANTINUUM,Quantinuum,Quantinuum/comb,0,0,1,C,2026-10-22,2026-12-04,
+QUANTINUUM,Quantinuum,Quantinuum/tierkreis-sc-demo,0,0,1,Python,2026-10-23,2026-11-18,
+QUANTINUUM,Quantinuum,Quantinuum/The-Impact-of-Qubit-Connectivity-on-Quantum-Advantage-in-Noisy-IQP-Circuits,0,0,0,Python,2026-10-28,2026-10-28,"Code release for Placidi, L., Rinaldi, E., Fujii, K., & Liu, C.-Y. (2026). The impact of qubit connectivity on quantum advantage in noisy IQ"
+QUANTINUUM,Quantinuum,Quantinuum/quantinuum-nexus-pymeta,0,0,6,Python,2026-11-09,2026-12-07,Quantinuum's suite of developer tools
+QUANTINUUM,Quantinuum,Quantinuum/HackathonPushQuantum2026,2,0,0,Python,2026-11-20,2026-11-21,
+IQM FINLAND,iqm-finland,iqm-finland/KQCircuits,206,114,11,Python,2020-08-10,2026-12-02,KLayout Python library for integrated quantum circuit design.
+IQM FINLAND,iqm-finland,iqm-finland/iqm-academy-qec-hackathon-eth-zurich,2,4,0,,2022-04-07,2022-04-08,This repository contains notes for the hardware challenge at the QEC Hackathon
+IQM FINLAND,iqm-finland,iqm-finland/iqm-academy-cheat-sheets,20,3,0,,2022-04-14,2023-04-25,Quantum Cheat Sheets!
+IQM FINLAND,iqm-finland,iqm-finland/iqm-academy-womanium-hackathon-DAQC-VQE,11,24,0,Jupyter Notebook,2022-07-26,2022-08-08,This repository contains description and examples for the DAQC VQE challenge for the Womanium Hackathon 2022.
+IQM FINLAND,iqm-finland,iqm-finland/KQCircuits-Examples,4,0,2,Jupyter Notebook,2023-01-17,2023-04-20,Example notebooks for using KQCircuits
+IQM FINLAND,iqm-finland,iqm-finland/Q_Reservoir,1,1,0,Jupyter Notebook,2023-12-01,2024-09-17,
+IQM FINLAND,iqm-finland,iqm-finland/sdk,19,5,3,Python,2025-01-03,2026-12-04,Documentation pages for IQM's client-side libraries.
+IQM FINLAND,iqm-finland,iqm-finland/iqm-academy-examples,0,0,0,,2025-03-26,2025-03-26,
+IQM FINLAND,iqm-finland,iqm-finland/resonance-example-notebooks,0,0,0,Jupyter Notebook,2025-11-25,2026-12-07,This repository contains some example quickstart notebooks that can be used to experience IQM Resonance
+IQM FINLAND,iqm-finland,iqm-finland/weekly-sales,0,0,0,,2025-12-02,2025-12-02,Data files required for code assignment (DnA)
+IQM FINLAND,iqm-finland,iqm-finland/resonance-qbraid-notebooks,0,0,0,Jupyter Notebook,2025-12-02,2026-12-07,
+IQM FINLAND,iqm-finland,iqm-finland/quantum-hack-2025-madrid,2,1,0,Jupyter Notebook,2025-12-05,2025-12-13,Learn more here: https://meetiqm.com/quantum-hack/
+IQM FINLAND,iqm-finland,iqm-finland/QDMI-on-IQM,16,5,15,C++,2026-01-15,2026-12-07,QDMI on IQM
+PSIQUANTUM,PsiQ,PsiQ/gdsfactory,19,0,0,Python,2020-01-24,2022-07-10,Python package to generate GDS layouts.
+PSIQUANTUM,PsiQ,PsiQ/gdslib,2,3,0,,2020-01-28,2020-07-27,"gdslib for testing gdsfactory, we hash the components in this library"
+PSIQUANTUM,PsiQ,PsiQ/bartiq,57,30,31,Python,2024-03-08,2026-10-26,Bartiq
+PSIQUANTUM,PsiQ,PsiQ/qref,52,12,20,Python,2024-03-08,2026-11-06,Quantum Resource Estimate Format
+PSIQUANTUM,PsiQ,PsiQ/circuit-hub,1,0,0,,2026-02-05,2026-11-17,Circuit Hub is a centralized repository for storing and sharing .circuit files used by Circuit Designer. It serves as a growing library of e
+PSIQUANTUM,PsiQ,PsiQ/psiqdk,25,3,14,Jupyter Notebook,2026-04-22,2026-12-07,"Meta-package for PsiQuantum's Quantum Development Kit; install once to pull in workbench, algorithms, and visualization at compatible versio"
+PSIQUANTUM,PsiQ,PsiQ/workbench-quantum-katas,23,9,0,Jupyter Notebook,2026-05-07,2026-12-02,Self-paced programming tutorials for learning fault-tolerant quantum computing using PsiQDK
+PSIQUANTUM,PsiQ,PsiQ/psiq-fermi-hubbard,9,0,0,Python,2026-09-09,2026-09-22,
+PSIQUANTUM,PsiQ,PsiQ/quantum_cheese,16,2,0,Jupyter Notebook,2026-10-30,2026-11-02,
+PSIQUANTUM,PsiQ,PsiQ/psiqdk-hackathon-template,0,0,1,Python,2026-11-19,2026-12-01,Copier template for PsiQDK hackathon projects
+PSIQUANTUM,PsiQ,PsiQ/orbace,1,0,0,Python,2026-11-23,2026-11-24,
+ATOM COMPUTING,atom-computing,atom-computing/coverage-failure,0,0,0,Python,2024-05-25,2024-05-26,
+ATOM COMPUTING,atom-computing,atom-computing/lombardo-extender-board,2,0,0,Python,2024-08-28,2024-09-27,Extender board for the front-panel connector on the DAMC-FMC2ZUP carrier
+QUANTUM MACHINES,qua-platform,qua-platform/qua-libs,140,83,64,Python,2020-09-06,2026-12-07,High level libraries over QUA
+QUANTUM MACHINES,qua-platform,qua-platform/py-qua-tools,63,33,20,Python,2021-06-08,2026-11-20,Tools for enhancing your quantum experiments
+QUANTUM MACHINES,qua-platform,qua-platform/specifications,0,0,0,,2022-02-24,2022-02-24,
+QUANTUM MACHINES,qua-platform,qua-platform/quam,30,13,12,Python,2023-07-11,2026-11-04,"The Quantum Abstract Machine (QUAM) is a comprehensive framework designed to abstract and manage quantum programming environments, providing"
+QUANTUM MACHINES,qua-platform,qua-platform/qualibrate-app,2,1,0,,2024-01-29,2026-11-02,Calibration software
+QUANTUM MACHINES,qua-platform,qua-platform/qua-qsim,11,6,6,Python,2024-05-16,2025-09-18,[DEPRECATED] A quantum simulator for QUA programs
+QUANTUM MACHINES,qua-platform,qua-platform/qualibrate-runner,2,0,0,,2024-05-29,2026-11-02,
+QUANTUM MACHINES,qua-platform,qua-platform/qualibrate-core,6,3,2,,2024-06-05,2026-11-02,
+QUANTUM MACHINES,qua-platform,qua-platform/qualibrate,9,2,7,,2024-06-24,2026-03-18,Advanced User-Programmed Calibration Software for Large-Scale Quantum Computers
+QUANTUM MACHINES,qua-platform,qua-platform/qualibrate-config,0,0,1,Python,2024-07-11,2026-12-06,
+QUANTUM MACHINES,qua-platform,qua-platform/qua-dashboards,0,4,18,Python,2025-01-14,2026-12-04,Interactive dashboards for QUA
+QUANTUM MACHINES,qua-platform,qua-platform/quam-builder,8,11,18,Python,2025-02-07,2026-12-07,
+QUANTUM MACHINES,qua-platform,qua-platform/qualibration-libs,3,7,6,Python,2025-03-13,2026-12-04,Collection of tools for QUAlibrate's calibration graphs
+QUANTUM MACHINES,qua-platform,qua-platform/qua-libs-superconducting,3,1,1,Python,2026-07-13,2026-11-18,
+QUANTUM MACHINES,qm-labs,qm-labs/public_kernel,0,0,0,C,2024-07-07,2024-07-07,
+QUANTUM MACHINES,qm-labs,qm-labs/public_uboot,0,0,1,C,2024-07-07,2026-04-13,
+QUANTUM MACHINES,qm-labs,qm-labs/qm-qua-sdk-public,8,0,0,Python,2024-12-31,2026-11-27,
+QUANTUM MACHINES,qm-labs,qm-labs/qm-documentation-public,1,1,0,Python,2025-02-06,2026-11-30,
+QUANTUM MACHINES,qm-labs,qm-labs/Fonts,0,0,0,,2025-06-12,2025-06-12,
+QUANTUM MACHINES,qm-labs,qm-labs/flutter_hdf5,0,0,1,Dart,2025-09-12,2026-11-12,
+QUANTUM MACHINES,qm-labs,qm-labs/ssh-ca-signer-releases,0,0,0,,2025-10-14,2026-10-27,Public binary releases for ssh-ca-signer CLI tool
+QUANTUM MACHINES,qm-labs,qm-labs/homebrew-tools,0,0,0,Ruby,2025-10-14,2026-10-27,Homebrew tap for Quantum Machines CLI tools
+QUANTUM MACHINES,qm-labs,qm-labs/qua-libs-core,2,0,0,Python,2026-07-10,2026-11-18,
