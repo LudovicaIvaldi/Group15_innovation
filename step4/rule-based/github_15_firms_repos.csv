@@ -140,18 +140,6 @@ MICROSOFT TECH LICENSING,microsoft,microsoft/qdk-chemistry,81,43,76,C++,2025-10-
 INTEL,intel,intel/intel-qs,263,77,15,C++,2020-02-21,2026-11-30,High-performance simulator of quantum circuits
 INTEL,intel,intel/quantum-application-building-blocks,9,5,0,C++,2024-11-12,2026-04-15,
 INTEL,intel,intel/quantum-sdk-docs,0,1,0,SCSS,2025-02-10,2026-03-05,
-FUJITSU,OpenQARP,OpenQARP/openqarp,91,11,10,Python,2026-09-14,2026-12-04,Open Quantum Application Research Package
-FUJITSU,OpenQARP,OpenQARP/lhc-qc-workshop-2026,1,0,0,,2026-09-16,2026-09-24,"Material for the LHC Quantum Computing Workshop @ Valencia, September 2026"
-FUJITSU,OpenQARP,OpenQARP/blog,0,0,0,HTML,2026-09-17,2026-12-07,Blog for OpenQARP
-FUJITSU,FujitsuResearch,FujitsuResearch/autoqubo,22,4,3,Python,2021-11-17,2024-01-17,"Automatic tool for converting a high-level description of an optimization problem, written in Python, into an equivalent QUBO."
-FUJITSU,FujitsuResearch,FujitsuResearch/QDD,0,0,0,,2023-11-09,2023-11-09,Decision Diagram based Quantum simulator
-FUJITSU,FujitsuResearch,FujitsuResearch/dbcquantum,0,0,0,Python,2024-10-23,2025-08-06,A Python framework for verifying quantum applications through assertions.
-FUJITSU,FujitsuResearch,FujitsuResearch/Stabilizer-Logical-Product-Ansatz,0,0,0,Jupyter Notebook,2025-09-16,2026-06-23,Stabilizer-Logical Product Ansatz for efficient gradient estimation in variational quantum algorithms
-FUJITSU,FujitsuResearch,FujitsuResearch/Geometrically-Local-Quantum-Kernel,0,0,0,Jupyter Notebook,2025-09-27,2026-10-27,
-FUJITSU,FujitsuResearch,FujitsuResearch/Iterative-Quantum-Feature-Maps,0,0,0,Jupyter Notebook,2026-02-13,2026-03-05,
-FUJITSU,FujitsuResearch,FujitsuResearch/mpe-uap,1,0,0,Python,2026-02-24,2026-02-27,Many-body Projected Ensemble framework for Universal Approximation Property of Learning Quantum Data Distribution
-FUJITSU,FujitsuResearch,FujitsuResearch/chaotic-qdm,0,1,0,Python,2026-02-24,2026-03-18,"Code implementation for the paper ""Learning Quantum Data Distribution via Chaotic Quantum Diffusion Model"""
-FUJITSU,FujitsuResearch,FujitsuResearch/early-ftqc-qpe-resource,1,0,0,Jupyter Notebook,2026-03-30,2026-03-30,"This repository contains the code and processed data used in  ""Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tole"
 ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda,83,18,2,C++,2018-01-07,2019-11-06,QPanda is Quantum Software Development Kit for quantum computing and quantum cloud service
 ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/QPanda-2,1205,113,19,C++,2018-06-05,2024-11-13,"QPanda 2 is an open source quantum computing framework developed by  OriginQC that can be used to build, run, and optimize quantum algorithm"
 ORIGIN QUANTUM COMPUTING TECH HEFEI,OriginQ,OriginQ/qurator-vscode,22,12,15,TypeScript,2019-01-17,2022-12-08,A general purpose quantum programming language.
